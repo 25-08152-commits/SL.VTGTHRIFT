@@ -1,13 +1,21 @@
-# SL.VTGTHRIFT
-A Java Swing desktop application featuring stock management, multi-item checkout, transaction history, and printable sales receipts for garment retail.
-SL.VTGTHRIFT Inventory & POS System is a Java Swing desktop application designed for garment retail management. It features real-time inventory tracking with low-stock alerts, a multi-item cart point-of-sale system, formatted receipt printing, and persistent CSV data storage for sales and stock records.
+# SL.VTGTHRIFT — Garment Inventory & Point-of-Sale System
 
-Key Features 
+## Folder Contents
+- `ThriftInventorySystem.java` — Main Java Swing application covering inventory management, multi-item POS checkout, CSV persistence, and basic receipts (with optional printing/receipt image hooks).
+- `inventory_data.csv` — Starter CSV data file for inventory items (`id,name,category,quantity,price`).
+- `sales_history.csv` — Starter CSV file for sales history (`transactionId,date,grandTotal,itemCount`).
 
-Inventory Dashboard: Categorized garment stock tracking, real-time inventory valuation, and automated low-stock warnings.
+## Quick Run Instructions
+1. Open a terminal inside the `ThriftInventorySystem` folder.
+2. Compile:
+   ```bash
+   javac ThriftInventorySystem.java
+   ```
+3. Run:
+   ```bash
+   java ThriftInventorySystem
+   ```
 
-Multi-Item POS System: Dynamic shopping cart management with automatic stock validation and checkout. 
-
-Receipt Printing: Formatted receipt generation using Java’s native Printable API.   
-
-Sales Reporting & History: Persistent sales logging with transaction summary breakdowns.   Local Data Persistence: Automated CSV file read/write operations for stock and transaction history.   
+## Notes
+- Receipt printing is optional at checkout; advanced printing and receipt images remain optional/configurable.
+- Item editing is not included in the current build (adding items and automatic stock adjustments during cart/checkout actions are supported).
